@@ -1,6 +1,6 @@
 Link to the Lab
 
-https://catalog.demo.redhat.com/workshop/3x7qs5
+https://catalog.demo.redhat.com/workshop/9j58d
 
 Link to the selfrunning "Arcade" Demos
 
