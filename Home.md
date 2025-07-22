@@ -14,9 +14,10 @@ Add an ROI Analysis for 500 VMs running on 60 Nodes, and 200 are RHEL Guests
 
 Link to the Lab
 
-https://catalog.demo.redhat.com/workshop/9j58d
 
-Link to the selfrunning "Arcade" Demos
+https://catalog.demo.redhat.com/workshop/sgveva
+
+Link to the self-running "Arcade" Demos
 
 https://www.redhat.com/en/interactive-experiences#virtualization
 
