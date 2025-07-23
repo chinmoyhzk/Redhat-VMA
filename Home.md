@@ -7,6 +7,8 @@ Create a technical presentation on how to analyse the migration risk from VMware
 
 Add an ROI Analysis for 500 VMs running on 60 Nodes, and 200 are RHEL Guests
 
+https://claude.ai/share/5826f804-c063-4638-af3d-13f231543ca3
+
 
 
 
