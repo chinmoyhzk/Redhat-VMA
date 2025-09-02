@@ -15,6 +15,10 @@ Link to the Lab
 
 https://catalog.demo.redhat.com/workshop/chtn7s
 
+if all seats are taken plese use this one
+
+https://catalog.demo.redhat.com/workshop/chtn7s
+
 Password: OpenShift
 
 Link to the self-running "Arcade" Demos
