@@ -13,7 +13,9 @@ https://www.redhat.com/architect/portfolio
 
 Link to the Lab
 
-https://catalog.demo.redhat.com/workshop/sgveva
+https://catalog.demo.redhat.com/workshop/chtn7s
+
+Password: OpenShift
 
 Link to the self-running "Arcade" Demos
 
