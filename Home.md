@@ -17,7 +17,7 @@ https://catalog.demo.redhat.com/workshop/chtn7s
 
 if all seats are taken plese use this one
 
-https://catalog.demo.redhat.com/workshop/g9b5c
+https://catalog.demo.redhat.com/workshop/xntmex
 
 Password: OpenShift
 
